@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  --font-serif: "Noto Serif KR", Georgia, serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(ellipse 80% 55% at 15% -10%, rgba(45, 212, 191, 0.10), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 85% 0%, rgba(244, 63, 94, 0.08), transparent 55%),
+    radial-gradient(ellipse 60% 45% at 50% 100%, rgba(251, 191, 36, 0.06), transparent 60%),
+    #08090f;
+  min-height: 100vh;
+}
+
+.font-serif-kr {
+  font-family: var(--font-serif);
+}
+
+.cosmic-card {
+  background: linear-gradient(160deg, rgba(17, 22, 36, 0.88), rgba(11, 15, 25, 0.92));
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  backdrop-filter: blur(14px);
+}
+
+.cosmic-card-highlight {
+  background: linear-gradient(155deg, rgba(20, 42, 46, 0.65), rgba(13, 18, 30, 0.92));
+  border: 1px solid rgba(45, 212, 191, 0.34);
+  box-shadow: 0 0 36px -14px rgba(45, 212, 191, 0.28);
+}
+
+.cosmic-card-gold {
+  background: linear-gradient(155deg, rgba(44, 34, 18, 0.58), rgba(14, 17, 28, 0.92));
+  border: 1px solid rgba(251, 191, 36, 0.36);
+  box-shadow: 0 0 36px -14px rgba(251, 191, 36, 0.24);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(45, 212, 191, 0.45);
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-subtle-pulse {
+  animation: subtlePulse 3.2s ease-in-out infinite;
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.85);
+  cursor: pointer;
+}
